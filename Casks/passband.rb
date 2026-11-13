@@ -1,6 +1,6 @@
 cask "passband" do
-  version "0.0.19"
-  sha256 "c278a1b5ba888c24a428ec91eb1b20aab9eebb17afb307dd956ba08e558382e5"
+  version "0.0.20"
+  sha256 "68e4674b2dbbb40e0787a81fd7d96da950d82d89928f4971bf84542369595f6e"
 
   url "https://passband.app/download/Passband-#{version}.zip"
   name "Passband"
